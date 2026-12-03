@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e19" />
+  <title>Contact — NEXUS</title>
+  <meta name="description" content="Contact NEXUS about a build, an order, or a compatibility question. Send a message from the storefront demo." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23547bff'/%3E%3Cstop offset='1' stop-color='%238e6cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23080b14'/%3E%3Cpath d='M17 46V18h7l16 17V18h7v28h-7L24 29v17z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>try{if(localStorage.getItem('nexus-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name="theme-color"]')?.setAttribute('content','#C2CCD6')}}catch{}</script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Nexus home"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" data-route="home">Home</a><a href="shop.html#category/all" data-route="shop">Shop all</a><a href="components.html" data-route="components">Components</a><a href="reviews.html" data-route="reviews">Reviews</a><a href="about.html" data-route="about">About</a><a href="contact.html" data-route="contact" class="active" aria-current="page">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button search-open" type="button" aria-label="Search"><span aria-hidden="true">⌕</span></button><button class="account-button" id="account-open" type="button">Sign in</button><button class="cart-button" id="cart-open" type="button" aria-label="Shopping cart">Bag <span id="cart-count">0</span></button><button class="menu-toggle" type="button" aria-label="Open menu"><span aria-hidden="true">☰</span></button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="false"><span aria-hidden="true">☼</span><span class="theme-label">Light</span></button></div>
+  </header>
+  <main id="app">
+    <section class="page contact-page">
+      <div class="page-intro contact-intro section-pad">
+        <span class="eyebrow reveal">03 / CONTACT</span>
+        <h1 class="reveal">Talk to a<br><em>human.</em></h1>
+        <p class="reveal">Questions about a build, an order, or whether a part will fit? Send a note and we’ll point you in the right direction.</p>
+      </div>
+
+      <div class="contact-layout section-pad">
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <h2>Send us a note.</h2>
+          <p>Fields marked with an asterisk are required. This is a browser demo — messages are saved locally and are not sent to a server.</p>
+
+          <div class="form-grid">
+            <label class="form-field" data-field="name">
+              <span>Your name *</span>
+              <input type="text" name="name" autocomplete="name" maxlength="80" placeholder="Name shown with your message" required aria-required="true" aria-describedby="error-name" />
+              <small class="field-error" id="error-name" data-error-for="name" aria-live="polite"></small>
+            </label>
+            <label class="form-field" data-field="email">
+              <span>Email *</span>
+              <input type="email" name="email" autocomplete="email" maxlength="120" placeholder="you@example.com" required aria-required="true" aria-describedby="error-email" />
+              <small class="field-error" id="error-email" data-error-for="email" aria-live="polite"></small>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label class="form-field" data-field="topic">
+              <span>Topic *</span>
+              <select name="topic" required aria-required="true" aria-describedby="error-topic">
+                <option value="">Choose a topic</option>
+                <option value="build">Build guidance</option>
+                <option value="order">Order or delivery</option>
+                <option value="compatibility">Compatibility question</option>
+                <option value="returns">Returns or warranty</option>
+                <option value="other">Something else</option>
+              </select>
+              <small class="field-error" id="error-topic" data-error-for="topic" aria-live="polite"></small>
+            </label>
+            <label class="form-field" data-field="order">
+              <span>Order number <em>(optional)</em></span>
+              <input type="text" name="order" maxlength="32" placeholder="NX-00000" />
+              <small class="field-error" id="error-order" data-error-for="order" aria-live="polite"></small>
+            </label>
+          </div>
+
+          <label class="form-field" data-field="message">
+            <span>Message *</span>
+            <textarea name="message" rows="6" maxlength="600" placeholder="Tell us what you’re building, what you need, or what went wrong." required aria-required="true" aria-describedby="error-message message-count"></textarea>
+            <span class="field-hint" id="message-count">0 / 600</span>
+            <small class="field-error" id="error-message" data-error-for="message" aria-live="polite"></small>
+          </label>
+
+          <label class="form-consent">
+            <input type="checkbox" name="consent" required aria-required="true" aria-describedby="error-consent" />
+            <span>I agree to be contacted about this message. I understand this demo stores the note in this browser only. *</span>
+          </label>
+          <small class="field-error" id="error-consent" data-error-for="consent" aria-live="polite"></small>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Send message <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <aside class="contact-aside">
+          <section class="contact-card reveal">
+            <h2>Email us</h2>
+            <p>For order updates, the fastest route is the email address on your confirmation.</p>
+            <ul class="contact-list">
+              <li><b>General</b><a href="mailto:hello@nexus.example">hello@nexus.example</a></li>
+              <li><b>Build support</b><a href="mailto:build@nexus.example">build@nexus.example</a></li>
+              <li><b>Response time</b><span>Usually within one business day.</span></li>
+            </ul>
+          </section>
+
+          <section class="contact-card reveal">
+            <h2>Support hours</h2>
+            <ul class="contact-list">
+              <li><b>Monday – Friday</b><span>09:00 – 18:00</span></li>
+              <li><b>Saturday</b><span>10:00 – 14:00</span></li>
+              <li><b>Sunday</b><span>Closed</span></li>
+            </ul>
+          </section>
+
+          <section class="contact-card contact-faq reveal">
+            <h2>Quick answers</h2>
+            <details><summary>Will these parts fit together?</summary><p>Use the compatibility guidance on each product and send us the list if you want a second look.</p></details>
+            <details><summary>Can I change an order?</summary><p>Contact us with the order number as soon as possible. This demo does not process real orders.</p></details>
+            <details><summary>Do you ship outside the country?</summary><p>Shipping details are sample content in this prototype. A production store would confirm destinations at checkout.</p></details>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <section class="store-promises section-pad"><div><b aria-hidden="true">✓</b><span><strong>Compatibility guidance</strong><small>Build with confidence</small></span></div><div><b aria-hidden="true">↗</b><span><strong>Tracked delivery</strong><small>Clear shipping updates</small></span></div><div><b aria-hidden="true">◷</b><span><strong>Warranty support</strong><small>Help after your purchase</small></span></div><div><b aria-hidden="true">↩</b><span><strong>Easy returns</strong><small>Simple return information</small></span></div></section>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a><span class="mono">HARDWARE, IN FOCUS.</span><span class="mono">© 2026 NEXUS SUPPLY CO.</span><a class="mono" href="contact.html">CONTACT</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the index" aria-hidden="true"><div class="search-panel"><button class="modal-close" type="button" aria-label="Close search"><span aria-hidden="true">×</span></button><span class="eyebrow">SEARCH THE INDEX</span><label><span aria-hidden="true">⌕</span><input type="search" placeholder="Try ‘graphics card’" id="search-input" /></label><div class="search-suggestions" id="search-suggestions"><span class="mono">POPULAR</span><button type="button" data-cat="gpu">Graphics cards</button><button type="button" data-cat="cpu">Processors</button><button type="button" data-cat="ram">Memory</button></div></div></div>
+  <script src="app%20(2).js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

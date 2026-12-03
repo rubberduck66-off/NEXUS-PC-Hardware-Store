@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e19" />
+  <title>NEXUS — Hardware, in focus</title>
+  <meta name="description" content="Curated PC hardware, component guidance, and custom PC builds from NEXUS." />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23547bff'/%3E%3Cstop offset='1' stop-color='%238e6cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23080b14'/%3E%3Cpath d='M17 46V18h7l16 17V18h7v28h-7L24 29v17z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>try { if (localStorage.getItem('nexus-theme') === 'light') { document.documentElement.dataset.theme = 'light'; document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#C2CCD6') } } catch { }</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Nexus home"><span class="brand-mark">N</span><span>NEXUS<span
+          class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" data-route="home" class="active"
+        aria-current="page">Home</a><a href="shop.html#category/all" data-route="shop">Shop all</a><a
+        href="components.html" data-route="components">Components</a><a href="reviews.html"
+        data-route="reviews">Reviews</a><a href="about.html" data-route="about">About</a><a href="contact.html"
+        data-route="contact">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button search-open" type="button" aria-label="Search"><span
+          aria-hidden="true">⌕</span></button><button class="account-button" id="account-open" type="button">Sign
+        in</button><button class="cart-button" id="cart-open" type="button" aria-label="Shopping cart">Bag <span
+          id="cart-count">0</span></button><button class="menu-toggle" type="button" aria-label="Open menu"><span
+          aria-hidden="true">☰</span></button><button class="theme-toggle" id="theme-toggle" type="button"
+        aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="false"><span
+          aria-hidden="true">☼</span><span class="theme-label">Light</span></button></div>
+  </header>
+  <main id="app">
+    <section class="page home-page" id="home-page">
+      <section class="hero section-pad">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="live-dot"></span> BUILT FOR WHAT'S NEXT <span class="eyebrow-line"></span>
+            EST. 2026</div>
+          <h1>Hardware<br><span>in focus.</span></h1>
+          <p class="hero-text">The parts that make your world run. Curated for people who build, create, and push
+            further.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="shop.html#category/all">Shop all <span
+                aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="components.html">Explore components <span
+                aria-hidden="true">↓</span></a>
+            <button class="button button-outline" id="builder-open" type="button">Build a PC <span
+                aria-hidden="true">＋</span></button>
+          </div>
+          <div class="hero-meta"><span>01 — 08</span><span class="meta-line"></span><span>PRECISION, PIECE BY
+              PIECE</span></div>
+        </div>
+        <div class="hero-art reveal" role="img" aria-label="High-performance graphics card">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-coordinate" aria-hidden="true">NXS / 01<br>GPU SERIES</div>
+          <div class="gpu-render hero-gpu" aria-hidden="true">
+            <div class="gpu-back"></div>
+            <div class="gpu-body">
+              <div class="gpu-logo">NEXUS <b>RTX</b></div>
+              <div class="fan fan-a"><i></i></div>
+              <div class="fan fan-b"><i></i></div>
+              <div class="fan fan-c"><i></i></div>
+              <div class="gpu-edge"></div>
+            </div>
+            <div class="gpu-bracket"></div>
+          </div>
+          <div class="hero-art-caption" aria-hidden="true"><span>GEFORCE RTX 5080</span><span>01 / 08</span></div>
+          <div class="hero-glow" aria-hidden="true"></div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span>SCROLL TO EXPLORE</span><i></i></div>
+      </section>
+      <section class="ticker" aria-label="Store highlights">
+        <div>BUILT FOR PERFORMANCE <b aria-hidden="true">✳</b> THOUGHTFULLY SELECTED <b aria-hidden="true">✳</b> READY
+          FOR YOUR NEXT BUILD <b aria-hidden="true">✳</b> BUILT FOR PERFORMANCE <b aria-hidden="true">✳</b></div>
+      </section>
+      <section class="home-feature section-pad">
+        <div class="feature-heading reveal"><span class="eyebrow">A BETTER BUILDING BLOCK</span><span
+            class="mono">SPOTLIGHT / 001</span></div>
+        <div class="feature-card reveal">
+          <div class="feature-visual" aria-hidden="true">
+            <div class="chip-art"><span>AMD</span><b>RYZEN<br>9</b><small>9000 SERIES</small></div>
+            <div class="chip-orbit"></div>
+          </div>
+          <div class="feature-info">
+            <span class="eyebrow">PROCESSING / NEW GEN</span>
+            <h2>Make room<br>for more.</h2>
+            <p>Powerful, efficient, and ready to keep up with every idea.</p>
+            <button class="button button-outline" type="button" data-product="cpu-ryzen">Discover the Ryzen 9 <span
+                aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </section>
+      <section class="home-sales section-pad" aria-labelledby="sales-heading">
+        <div class="sales-card reveal">
+          <div class="sales-copy">
+            <span class="eyebrow"><span class="live-dot"></span> STORE ACTIVITY</span>
+            <h2 id="sales-heading">Upgrade files delivered<br><em>one build at a time.</em></h2>
+            <p>Live prototype counter tracking curated component upgrade files dispatched sequentially from the NEXUS
+              index.</p>
+          </div>
+          <div class="sales-metric">
+            <div class="sales-number-row">
+              <span class="sales-counter" id="sales-counter" aria-live="polite">1,200</span>
+              <span class="sales-delta mono" id="sales-delta">LIVE COUNTER</span>
+            </div>
+            <span class="sales-label mono">COMPONENT UPGRADE FILES SOLD</span>
+          </div>
+        </div>
+      </section>
+      <section class="home-cta section-pad">
+        <span class="eyebrow reveal">YOUR BUILD IS WAITING</span>
+        <h2 class="reveal">Start with the<br>right <em>parts.</em></h2>
+        <a class="button button-primary reveal" href="components.html">Find your components <span
+            aria-hidden="true">↗</span></a>
+      </section>
+    </section>
+    <section class="page listing-page hidden" id="listing-page"></section>
+  </main>
+  <section class="store-promises section-pad">
+    <div><b aria-hidden="true">✓</b><span><strong>Compatibility guidance</strong><small>Build with
+          confidence</small></span></div>
+    <div><b aria-hidden="true">↗</b><span><strong>Tracked delivery</strong><small>Clear shipping updates</small></span>
+    </div>
+    <div><b aria-hidden="true">◷</b><span><strong>Warranty support</strong><small>Help after your
+          purchase</small></span></div>
+    <div><b aria-hidden="true">↩</b><span><strong>Easy returns</strong><small>Simple return information</small></span>
+    </div>
+  </section>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXUS<span
+          class="brand-dot">.</span></span></a><span class="mono">HARDWARE, IN FOCUS.</span><span class="mono">© 2026
+      NEXUS SUPPLY CO.</span><a class="mono" href="contact.html">CONTACT</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the index"
+    aria-hidden="true">
+    <div class="search-panel"><button class="modal-close" type="button" aria-label="Close search"><span
+          aria-hidden="true">×</span></button><span class="eyebrow">SEARCH THE INDEX</span><label><span
+          aria-hidden="true">⌕</span><input placeholder="Try ‘graphics card’" id="search-input" /></label>
+      <div class="search-suggestions" id="search-suggestions"><span class="mono">POPULAR</span><button type="button"
+          data-cat="gpu">Graphics cards</button><button type="button" data-cat="cpu">Processors</button><button
+          type="button" data-cat="ram">Memory</button></div>
+    </div>
+  </div>
+  <script src="app%20(2).js"></script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e19" />
+  <title>Reviews — NEXUS</title>
+  <meta name="description" content="Read community notes and share your experience with NEXUS hardware and builds." />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23547bff'/%3E%3Cstop offset='1' stop-color='%238e6cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23080b14'/%3E%3Cpath d='M17 46V18h7l16 17V18h7v28h-7L24 29v17z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>try { if (localSatorage.getItem('nexus-theme') === 'light') { document.documentElement.dataset.theme = 'light'; document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#C2CCD6') } } catch { }</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Nexus home"><span class="brand-mark">N</span><span>NEXUS<span
+          class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" data-route="home">Home</a><a
+        href="shop.html#category/all" data-route="shop">Shop all</a><a href="components.html"
+        data-route="components">Components</a><a href="reviews.html" data-route="reviews" class="active"
+        aria-current="page">Reviews</a><a href="about.html" data-route="about">About</a><a href="contact.html"
+        data-route="contact">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button search-open" type="button" aria-label="Search"><span
+          aria-hidden="true">⌕</span></button><button class="account-button" id="account-open" type="button">Sign
+        in</button><button class="cart-button" id="cart-open" type="button" aria-label="Shopping cart">Bag <span
+          id="cart-count">0</span></button><button class="menu-toggle" type="button" aria-label="Open menu"><span
+          aria-hidden="true">☰</span></button><button class="theme-toggle" id="theme-toggle" type="button"
+        aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="false"><span
+          aria-hidden="true">☼</span><span class="theme-label">Light</span></button></div>
+  </header>
+  <main id="app">
+    <section class="page home-page" id="home-page">
+      <section class="reviews-section section-pad" id="reviews">
+        <div class="reviews-heading">
+          <span class="eyebrow">THE COMMUNITY / YOUR VOICE</span>
+          <h1>Built by us.<br><em>Reviewed by you.</em></h1>
+          <p>Share a note about your experience with NEXUS. Reviews stay in this browser demo.</p>
+        </div>
+        <div class="reviews-layout">
+          <form class="review-form" id="review-form">
+            <label>Your name<input type="text" name="name" maxlength="48" autocomplete="name" required
+                placeholder="Name shown with your review"></label>
+            <fieldset class="rating-field">
+              <legend>Your rating</legend>
+              <div class="rating-options">
+                <label><input type="radio" name="rating" value="5" aria-label="5 stars" required><span
+                    aria-hidden="true">★</span><small>5</small></label>
+                <label><input type="radio" name="rating" value="4" aria-label="4 stars"><span
+                    aria-hidden="true">★</span><small>4</small></label>
+                <label><input type="radio" name="rating" value="3" aria-label="3 stars"><span
+                    aria-hidden="true">★</span><small>3</small></label>
+                <label><input type="radio" name="rating" value="2" aria-label="2 stars"><span
+                    aria-hidden="true">★</span><small>2</small></label>
+                <label><input type="radio" name="rating" value="1" aria-label="1 star"><span
+                    aria-hidden="true">★</span><small>1</small></label>
+              </div>
+            </fieldset>
+            <label>Your feedback<textarea name="message" rows="4" maxlength="600" required
+                placeholder="What went well? What could be better?"></textarea></label>
+            <button class="button button-primary" type="submit">Post review <span aria-hidden="true">↗</span></button>
+            <p class="review-form-note" id="review-status" role="status" aria-live="polite">Please keep feedback helpful
+              and respectful.</p>
+          </form>
+          <div class="review-feed">
+            <div class="review-feed-heading"><span class="mono">LATEST NOTES</span><span class="mono" id="review-count"
+                aria-live="polite">0 REVIEWS</span></div>
+            <div id="review-list" class="review-list" aria-live="polite">
+              <p class="review-empty">No reviews yet. Be the first to leave feedback.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <section class="components-page hidden" id="components-page"></section>
+    <section class="page listing-page hidden" id="listing-page"></section>
+  </main>
+  <section class="store-promises section-pad">
+    <div><b aria-hidden="true">✓</b><span><strong>Compatibility guidance</strong><small>Build with
+          confidence</small></span></div>
+    <div><b aria-hidden="true">↗</b><span><strong>Tracked delivery</strong><small>Clear shipping updates</small></span>
+    </div>
+    <div><b aria-hidden="true">◷</b><span><strong>Warranty support</strong><small>Help after your
+          purchase</small></span></div>
+    <div><b aria-hidden="true">↩</b><span><strong>Easy returns</strong><small>Simple return information</small></span>
+    </div>
+  </section>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXUS<span
+          class="brand-dot">.</span></span></a><span class="mono">HARDWARE, IN FOCUS.</span><span class="mono">© 2026
+      NEXUS SUPPLY CO.</span><a class="mono" href="contact.html">CONTACT</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the index"
+    aria-hidden="true">
+    <div class="search-panel"><button class="modal-close" type="button" aria-label="Close search"><span
+          aria-hidden="true">×</span></button><span class="eyebrow">SEARCH THE INDEX</span><label><span
+          aria-hidden="true">⌕</span><input type="search" placeholder="Search hardware" id="search-input" /></label>
+      <div class="search-suggestions" id="search-suggestions"><span class="mono">POPULAR</span><button type="button"
+          data-cat="gpu">Graphics cards</button><button type="button" data-cat="cpu">Processors</button><button
+          type="button" data-cat="ram">Memory</button></div>
+    </div>
+  </div>
+  <script src="app%20(2).js"></script>
+</body>
+
+</html>

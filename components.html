@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e19" />
+  <title>Components — NEXUS</title>
+  <meta name="description" content="Curated PC hardware, component guidance, and custom PC builds from NEXUS." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23547bff'/%3E%3Cstop offset='1' stop-color='%238e6cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23080b14'/%3E%3Cpath d='M17 46V18h7l16 17V18h7v28h-7L24 29v17z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>try{if(localStorage.getItem('nexus-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name="theme-color"]')?.setAttribute('content','#C2CCD6')}}catch{}</script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Nexus home"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" data-route="home">Home</a><a href="shop.html#category/all" data-route="shop">Shop all</a><a href="components.html" data-route="components" class="active" aria-current="page">Components</a><a href="reviews.html" data-route="reviews">Reviews</a><a href="about.html" data-route="about">About</a><a href="contact.html" data-route="contact">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button search-open" type="button" aria-label="Search"><span aria-hidden="true">⌕</span></button><button class="account-button" id="account-open" type="button">Sign in</button><button class="cart-button" id="cart-open" type="button" aria-label="Shopping cart">Bag <span id="cart-count">0</span></button><button class="menu-toggle" type="button" aria-label="Open menu"><span aria-hidden="true">☰</span></button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="false"><span aria-hidden="true">☼</span><span class="theme-label">Light</span></button></div>
+  </header>
+  <main id="app">
+    <section class="page home-page hidden" id="home-page"></section>
+    <section class="components-page" id="components-page">
+      <div class="page-intro section-pad" id="components">
+        <span class="eyebrow reveal">02 / THE COMPONENT INDEX</span>
+        <h1 class="reveal">Choose your<br><em>building blocks.</em></h1>
+        <div class="intro-bottom reveal">
+          <p>Every part has a purpose. Find the piece that moves your build forward.</p>
+          <span class="mono">11 DEPARTMENTS <b aria-hidden="true">↓</b></span>
+        </div>
+      </div>
+      <div class="mosaic-scroll" id="category-mosaic">
+        <div class="mosaic-stage">
+          <div class="component-grid">
+            <a class="category-card gpu-card reveal" href="shop.html#category/gpu" data-category="gpu">
+              <div class="card-top"><span>01 / GRAPHICS</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-gpu">
+                <img class="component-photo" src="assets/gpu.png" alt="" decoding="async">
+                <div class="gpu-render card-gpu"><div class="gpu-back"></div><div class="gpu-body"><div class="gpu-logo">NEXUS <b>RTX</b></div><div class="fan fan-a"><i></i></div><div class="fan fan-b"><i></i></div><div class="fan fan-c"><i></i></div><div class="gpu-edge"></div></div></div>
+              </div>
+              <div class="card-copy"><div><h2>Graphics<br>cards<span>.</span></h2><p>THE FRAME MAKERS</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card cpu-card reveal" href="shop.html#category/cpu" data-category="cpu">
+              <div class="card-top"><span>02 / PROCESSING</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-cpu">
+                <img class="component-photo" src="assets/cpu.png" alt="" decoding="async">
+                <div class="cpu-chip"><span>CORE</span><b>i9</b><small>UNLOCKED</small></div>
+              </div>
+              <div class="card-copy"><div><h2>Processors<span>.</span></h2><p>THE THINKING CORE</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card ram-card reveal" href="shop.html#category/ram" data-category="ram">
+              <div class="card-top"><span>03 / MEMORY</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-ram">
+                <img class="component-photo" src="assets/ram.png" alt="" decoding="async">
+                <div class="ram-stick"><i></i><i></i><i></i><i></i></div>
+                <div class="ram-stick second"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="card-copy"><div><h2>Memory<span>.</span></h2><p>MOVE AT THE SPEED OF THOUGHT</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card board-card reveal" href="shop.html#category/motherboards" data-category="motherboards">
+              <div class="card-top"><span>04 / FOUNDATION</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-board">
+                <img class="component-photo" src="assets/motherboard.png" alt="" decoding="async">
+                <div class="board-art"><span class="board-socket"></span><i></i><i></i><i></i><b>01</b></div>
+              </div>
+              <div class="card-copy"><div><h2>Motherboards<span>.</span></h2><p>WHERE IT ALL CONNECTS</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card storage-card reveal" href="shop.html#category/storage" data-category="storage">
+              <div class="card-top"><span>05 / STORAGE</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-storage">
+                <img class="component-photo" src="assets/storage.png" alt="" decoding="async">
+                <div class="ssd-art"><b>NEXUS</b><span>NVMe<br>2TB</span><i></i></div>
+              </div>
+              <div class="card-copy"><div><h2>Storage<span>.</span></h2><p>SPACE TO GO FURTHER</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card cooling-card reveal" href="shop.html#category/cooling" data-category="cooling">
+              <div class="card-top"><span>06 / THERMALS</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-cooling">
+                <img class="component-photo" src="assets/cooling.png" alt="" decoding="async">
+                <div class="cooler"><div class="cooler-fan"><i></i></div><div class="cool-tube"></div></div>
+              </div>
+              <div class="card-copy"><div><h2>Cooling<span>.</span></h2><p>KEEP YOUR COOL</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card case-card reveal" href="shop.html#category/cases" data-category="cases">
+              <div class="card-top"><span>07 / ENCLOSURES</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-case">
+                <img class="component-photo" src="assets/case.png" alt="" decoding="async">
+                <div class="pc-case"><div class="case-glass"></div><div class="case-fan"></div><div class="case-light"></div></div>
+              </div>
+              <div class="card-copy"><div><h2>Cases<span>.</span></h2><p>GIVE YOUR BUILD A HOME</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card psu-card reveal" href="shop.html#category/power-supplies" data-category="power-supplies">
+              <div class="card-top"><span>08 / POWER</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-psu">
+                <img class="component-photo" src="assets/psu.png" alt="" decoding="async">
+                <div class="psu-art"><div class="psu-grid">✳</div><b>850<br><small>WATTS</small></b></div>
+              </div>
+              <div class="card-copy"><div><h2>Power supplies<span>.</span></h2><p>THE CURRENT THAT CONNECTS</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card monitor-card reveal" href="shop.html#category/monitors" data-category="monitors">
+              <div class="card-top"><span>09 / DISPLAYS</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-monitor"><img class="component-photo" src="assets/monitor.jpg" alt="" decoding="async"></div>
+              <div class="card-copy"><div><h2>Monitors<span>.</span></h2><p>SEE EVERY DETAIL</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card systems-card reveal" href="shop.html#category/systems" data-category="systems">
+              <div class="card-top"><span>10 / READY BUILDS</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-system"><img class="component-photo" src="assets/gaming-pc.jpg" alt="" decoding="async"></div>
+              <div class="card-copy"><div><h2>PCs &amp; laptops<span>.</span></h2><p>READY WHEN YOU ARE</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="category-card accessories-card reveal" href="shop.html#category/accessories" data-category="accessories">
+              <div class="card-top"><span>11 / PERIPHERALS</span><span>EXPLORE ↗</span></div>
+              <div class="category-art art-accessories"><img class="component-photo" src="assets/accessories.jpg" alt="" decoding="async"></div>
+              <div class="card-copy"><div><h2>Accessories<span>.</span></h2><p>KEYBOARDS · MICE · AUDIO · MORE</p></div><span class="round-arrow" aria-hidden="true">↗</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="page listing-page hidden" id="listing-page"></section>
+  </main>
+  <section class="store-promises section-pad"><div><b aria-hidden="true">✓</b><span><strong>Compatibility guidance</strong><small>Build with confidence</small></span></div><div><b aria-hidden="true">↗</b><span><strong>Tracked delivery</strong><small>Clear shipping updates</small></span></div><div><b aria-hidden="true">◷</b><span><strong>Warranty support</strong><small>Help after your purchase</small></span></div><div><b aria-hidden="true">↩</b><span><strong>Easy returns</strong><small>Simple return information</small></span></div></section>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a><span class="mono">HARDWARE, IN FOCUS.</span><span class="mono">© 2026 NEXUS SUPPLY CO.</span><a class="mono" href="contact.html">CONTACT</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the index" aria-hidden="true"><div class="search-panel"><button class="modal-close" type="button" aria-label="Close search"><span aria-hidden="true">×</span></button><span class="eyebrow">SEARCH THE INDEX</span><label><span aria-hidden="true">⌕</span><input type="search" placeholder="Search hardware" id="search-input" /></label><div class="search-suggestions" id="search-suggestions"><span class="mono">POPULAR</span><button type="button" data-cat="gpu">Graphics cards</button><button type="button" data-cat="cpu">Processors</button><button type="button" data-cat="ram">Memory</button></div></div></div>
+  <script src="app%20(2).js"></script>
+</body>
+</html>
